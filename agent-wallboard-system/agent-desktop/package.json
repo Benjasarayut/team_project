@@ -1,0 +1,19 @@
+{
+  "name": "agent-desktop",
+  "version": "1.0.0",
+  "description": "Agent Wallboard Electron Desktop App",
+  "main": "main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "electron-dev": "electron .",
+    "package": "electron-packager . agent-desktop --platform=win32 --arch=x64 --overwrite"
+  },
+  "dependencies": {
+    "electron": "^32.1.2",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "electron-packager": "^17.1.2"
+  }
+}
