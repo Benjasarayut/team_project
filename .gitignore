@@ -20,3 +20,10 @@ yarn-error.log*
 
 # Allow example env files
 */.env.example
+**/node_modules/
+node_modules/
+**/dist/
+**/build/
+.env
+.env.*
+*/.env.example
